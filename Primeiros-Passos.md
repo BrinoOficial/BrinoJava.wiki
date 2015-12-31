@@ -1,7 +1,7 @@
 #Primeiros Passos
 Para utilizar o Brino, baixe a versão mais recente da página de [releases](https://github.com/RatosDePC/Brino/releases). Depois de baixar, extraia os aquivos em algum lugar que você lembre(Aquela área de trabalho bagunçada onde você coloca tudo deve servir...).
 ##Configurando o Notepad++
-Para escrever o código utilizando o Notepad++, instale-o a partir [deste](https://notepad-plus-plus.org/repository/6.x/6.8.8/npp.6.8.8.Installer.exe) link. Depois de instalado, siga os passos para configurar o Br++ (linguagem do brino) no Notepad++:
+Para escrever o código utilizando o Notepad++, instale-o a partir [deste](https://notepad-plus-plus.org/repository/6.x/6.8.8/npp.6.8.8.Installer.exe) link. Depois de instalado, siga os passos para configurar o Br++ (linguagem do brino) no Notepad++:    
 1. Abra o Notepad++;    
 2. Selecione a aba `Linguagem` e clique em `Define sua linguagem...`;    
 3. Na aba aberta, clique em `Importar` e procure o arquivo <BrppNotepad> na pasta do release extraído(caso o arquivo não apareça para ser selecionado, abra a pasta e renomeie o arquivo <BrppNotepad> para <BrppNotepad.xml> e ele deverá aparecer);    
