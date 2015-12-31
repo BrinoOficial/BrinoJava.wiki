@@ -8,7 +8,7 @@ Para escrever o código utilizando o Notepad++, instale-o a partir [deste](https
 4. Reinicie o Notepad++;    
 5. Ao abrir o Notepad++ para programar em Brino, selecione a aba `Linguagem` e clique em `Br++`;   
 ##Testando o Brino
-Para testar:
+Para testar:    
 1. baixe os [exemplos](https://github.com/Peixe3d/Brino/files/72546/exemplos.zip) e extraia em alguma pasta que você ache depois(Já sabe... a Área de Trabalho está linda hoje...);    
 2. Abra a pasta de exemplos Básicos e selecione o arquivo Piscar.brpp. O Windows te perguntará como deve abrir o arquivo, selecione o Notepad++;     
 3. Leia o arquivo o quanto quiser(é até bonitinho!);     
