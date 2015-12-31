@@ -7,7 +7,7 @@ Para escrever o código utilizando o Notepad++, instale-o a partir [deste](https
 0. Ligue o seu computador (parece meio inútil ter que dizer isso, mas nunca duvide da capacidade humana, nem pra mais, nem pra menos);   
 1. Abra o Notepad++;    
 2. Selecione a aba `Linguagem` (na parte superior) e clique em `Defina sua linguagem...`;    
-3. Na aba aberta, clique em `Importar` e procure o arquivo <BrppNotepad> na pasta do release extraído(caso o arquivo não apareça para ser selecionado, abra a pasta e renomeie o arquivo <BrppNotepad> para <BrppNotepad.xml> e ele deverá aparecer);    
+3. Na aba aberta, clique em `Importar` e procure o arquivo `BrppNotepad` na pasta do release extraído(caso o arquivo não apareça para ser selecionado, abra a pasta e renomeie o arquivo `BrppNotepad` para `BrppNotepad.xml` e ele deverá aparecer);    
 4. Reinicie o Notepad++;    
 5. Ao abrir o Notepad++ para programar em Brino, selecione a aba `Linguagem` e clique em `Br++`;
 6. orgulhe-se de seu progresso;    
