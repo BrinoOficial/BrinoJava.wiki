@@ -19,7 +19,7 @@ Mais informações sobre a configuração do Brino e utilização do compilador 
 
 ##Como contribuir?
 Como colaborar com o projeto:   
-O compilador Brino foi desenvolvido em Java utilizando o Eclipse IDE. Para contribuir você pode clonar o projeto (pelo GitHub e não geneticamente) e importa-lo para o Eclipse IDE. É possivel reportar bugs (erros, não insetos. Obs.: caso realmente sejam insetos, não coma mais pizza enquanto usa o computador, as garotas não acham isso legal; mas suuper de boas deixar a maquiagem na pia) e pedir novas funções (não do tipo de primeiro ou segundo grau) pela nossa página [de Issues do GitHub](https://github.com/Peixe3d/Brino/issues)
+O compilador Brino foi desenvolvido em Java utilizando o Eclipse IDE. Para contribuir você pode clonar o projeto (pelo GitHub e não geneticamente) e importa-lo para o Eclipse IDE. É possivel reportar bugs (erros, não insetos. Obs.: caso realmente sejam insetos, não coma mais pizza enquanto usa o computador, as garotas não acham isso legal; mas suuper de boas deixar a maquiagem na pia) e pedir novas funções (não do tipo de primeiro ou segundo grau) pela nossa página de [Issues](https://github.com/Peixe3d/Brino/issues) do GitHub.
 
 ### Autores e Contribuidores
  2015, Mateus Berardo (@Peixe3D), Gabriel e Víctor Pacheco (@granix3) e Rafael Mascarenhas (@rafaelmdalmoro).
