@@ -5,7 +5,7 @@ Brino é uma ferramenta de ensino de programação em português inovadora volta
 ##Como começar?
 Para aprender Brino, você vai precisar de:     
 * Um computador com o java instalado;    
-* Notepad++(baixe [aqui](https://notepad-plus-plus.org/repository/6.x/6.8.8/npp.6.8.8.Installer.exe));     
+* Notepad++(baixe [aqui](https://notepad-plus-plus.org/repository/6.x/6.8.8/npp.6.8.8.Installer.exe))(Agora não é mais necessário, desenvolvemos nosso próprio IDE!!!);     
 * Uma placa Arduino;     
 * A última versão do Arduino IDE (baixe [aqui](https://www.arduino.cc/en/Main/Software));          
 * Um cabo para ligar o Arduino e o seu PC;     
