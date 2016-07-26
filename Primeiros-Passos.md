@@ -11,5 +11,6 @@ Não é mais que um google tradutor de códigos que exagerou no whey para nos da
 4.5. Se não funcionar repita os passos anteriores;    
 4.75. Se os problemas persistirem, entrem em contato com um medico ou farmacêutico, leia a bula (brincadeira, enviei um e-mail para nossa equipe @sup.br.ino@gmail.com ~aceitamos elogios também, vocês são lindos~). 
 5. desinstale o baidu (incrivel como ele sempre aparece, mas teoricamente ele não será instalado ^^).    
-   
+ 
+##Vale a pena lembrar que é perigoso seguir sozinho, então pegue [essa](https://github.com/StarFruitBrasil/ApostilaBrino) apostila para ajuda-lo!!!
 ### Muito obrigado pela atenção, que o poderoso processador de seu computador seja abençoado!
