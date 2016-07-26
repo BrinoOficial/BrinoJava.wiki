@@ -1,8 +1,9 @@
 # Primeiros Passos
-Antes de mais nada vamos descobrir pra que essa bagaça com nome simpatico, Br.ino:    
-Não é nada mais que um google tradutor de códigos que exagerou no whey para nos dar uma forcinha (O que eu estou fazendo da minha vida? = /, desculpas pelo trocadilho), nesse maromba escreveremos códigos (podendo utilizer tanto o portugues do brino quanto o ingles do compilador original do arduino) e ele os converte para arquivos .ino que podem ser compilados para o arduino.    
+Antes de mais nada vamos descobrir pra que essa bagaça com nome simpático, Br.ino:    
+Não é mais que um google tradutor de códigos que exagerou no whey para nos dar uma forcinha, nesse maromba escreveremos códigos (podendo utilizer tanto o portugues do brino quanto o inglês do compilador original do arduino no mesmo código) e ele os converte para arquivos ".ino" que podem ser compilados para o arduino.    
 
 ##Para utilizar o Brino, siga os passos abaixo:    
+0. Infelizmente o nosso programa so funciona em computadores windows de base 64 bits, os nossos programadores estão abusando de café com enérgico para finalizar versões compativeis com os demais sistemas operacionais;
 1. Ligue o seu computador (parece meio inútil ter que dizer isso, mas nunca duvide da capacidade humana, nem pra mais, nem pra menos);   
 2. baixe a versão mais recente na página de [releases](https://github.com/RatosDePC/Brino/releases).
 3. Depois de baixar, extraia os aquivos em algum lugar que você lembre (Dar cabeçadas no teclado e nomear suas coisas com "luifgblirbdligdbs", pode ser bem divertido, mas é bem inconveniente na hora de achar os arquivos depois de um tempo).
