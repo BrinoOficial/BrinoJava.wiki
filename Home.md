@@ -13,7 +13,7 @@ Para aprender Brino, você vai precisar de:
 * **Pizza**(item importante).
 
 ##Primeiros Passos
-Mais informações sobre a configuração do Brino e utilização do compilador para edição do código podem ser encontradas na página de [Primeiros Passos](https://github.com/RatosDePC/Brino/wiki/Primeiros-Passos) no wiki do projeto.    
+Mais informações sobre a configuração do Brino e utilização do compilador para edição do código podem ser encontradas na página de [Primeiros Passos](https://github.com/RatosDePC/Brino/wiki/Primeiros-Passos) no wiki do projeto ou na apostila sobre ele que esta disponível [aqui](https://github.com/StarFruitBrasil/ApostilaBrino). Nela você também encontrará projetos interessantes e um breve resumo sobre eletrônica e programação básicas.    
 
 ##Como contribuir?
 Como colaborar com o projeto:   
