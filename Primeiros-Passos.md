@@ -1,6 +1,6 @@
 # Primeiros Passos
-Antes de mais nada vamos descobrir o que é o Br.ino:    
-Não é nada mais que um google tradutor de códigos que exagerou no whey para nos dar uma forcinha, nesse maromba que escreveremos os códigos (podendo utilizar tanto o português do Br.ino quanto o inglês do compilador original do arduino no mesmo código) e ele os converte para arquivos ".ino" que podem ser compilados para o arduino.    
+Antes de mais nada vamos explicar o que é o Brino:    
+Não é nada mais que um google tradutor de códigos que exagerou no whey para nos dar uma forcinha, nesse maromba que escreveremos os códigos (podendo utilizar tanto o português do Brino quanto o inglês do compilador original do arduino no mesmo código) e ele os converte para arquivos ".ino" que podem ser compilados para o arduino.    
 
 ##Para utilizar o Br.ino, siga os passos abaixo:    
 0. Infelizmente o nosso programa só funciona em computadores windows de base 64 bits, os nossos programadores estão trabalhando arduamente para finalizar versões compatíveis com os demais sistemas operacionais;
