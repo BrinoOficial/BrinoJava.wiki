@@ -20,7 +20,7 @@ se (x > 120){
 ```    
 A condição a ser analisada entre parênteses requer o uso de um ou mais comparadores:    
 ## Comparadores    
-```
+```java
 x == y (x é igual a y)     
 x != y (x é diferente de y)    
 x < y (x é menor que y)    
