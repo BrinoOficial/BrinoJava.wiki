@@ -1,4 +1,3 @@
-# Configuracao
 A função Configuracao() é utilizada quando seu rascunho começa. Usa-se para inicializar variáveis, modos de pino, etc. Será executada apenas uma vez, após cada reset da placa Arduíno.
 
 ## **Exemplo**
