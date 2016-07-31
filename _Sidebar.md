@@ -6,7 +6,7 @@
       * **[Principal()](https://github.com/StarFruitBrasil/Brino/wiki/Principal())**    
 
      Estruturas de Controle     
-      * se      
+      * **[se](https://github.com/StarFruitBrasil/Brino/wiki/se)**      
       * se/senao    
       * para     
       * enquanto     
