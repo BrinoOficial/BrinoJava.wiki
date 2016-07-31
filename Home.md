@@ -12,7 +12,7 @@ Para aprender Brino, você vai precisar de:
 * Um reator nuclear (ou só uma tomada mesmo...);      
 * Algumas peças para montar os projetos;     
 * Disposição;        
-* **Pizza** (item importante).
+* Pizza (item importante).
 
 ##Primeiros Passos:
 Mais informações sobre a configuração do Brino e utilização do compilador para edição do código podem ser encontradas na página de [Primeiros Passos](https://github.com/RatosDePC/Brino/wiki/Primeiros-Passos) no wiki do projeto ou na apostila sobre ele que esta disponível [aqui](https://github.com/StarFruitBrasil/ApostilaBrino). Nela você também encontrará projetos interessantes e um breve resumo sobre eletrônica e programação básicas.    
