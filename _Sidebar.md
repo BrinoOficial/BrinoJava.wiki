@@ -1,6 +1,7 @@
 * **[Home](https://github.com/StarFruitBrasil/Brino/wiki)**     
 * **[Documentação](https://github.com/StarFruitBrasil/Brino/wiki/Documenta%C3%A7%C3%A3o)**
    * **Estrutura**    
-      * **[Configuracao()](https://github.com/StarFruitBrasil/Brino/wiki/Configuracao())**   
+      * **[Configuracao()](https://github.com/StarFruitBrasil/Brino/wiki/Configuracao())**
+      * **[Principal()](https://github.com/StarFruitBrasil/Brino/wiki/Principal())**   
   
 * **[Primeiros Passos](https://github.com/StarFruitBrasil/Brino/wiki/Primeiros-Passos)**
