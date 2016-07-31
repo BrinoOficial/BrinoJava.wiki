@@ -7,7 +7,7 @@
 
      Estruturas de Controle     
       * **[se](https://github.com/StarFruitBrasil/Brino/wiki/se)**      
-      * se/senao    
+      * **[se/senao](https://github.com/StarFruitBrasil/Brino/wiki/Se-Senao)**    
       * para     
       * enquanto     
  
