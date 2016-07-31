@@ -1,0 +1,1 @@
+Depois de criar uma função configuração, a qual inicializa e define os valores iniciais, a função Principal() executa repetidamente suas instruções, permitindo que o seu programa possa reagir a cada resposta obtida. Use-a para controlar ativamente o Arduino.
