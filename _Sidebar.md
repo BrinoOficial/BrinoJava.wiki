@@ -3,4 +3,4 @@
 * **Estrutura**    
    * **[Configuracao()](https://github.com/StarFruitBrasil/Brino/wiki/Configuracao())**   
   
-**[Primeiros Passos](https://github.com/StarFruitBrasil/Brino/wiki/Primeiros-Passos)**
+[Primeiros Passos](https://github.com/StarFruitBrasil/Brino/wiki/Primeiros-Passos)
