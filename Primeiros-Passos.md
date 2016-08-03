@@ -3,7 +3,7 @@ Antes de mais nada vamos explicar o que é o Brino:
 Não é nada mais que um google tradutor de códigos que exagerou no whey para nos dar uma forcinha, nesse maromba que escreveremos os códigos (podendo utilizar tanto o português do Brino quanto o inglês do compilador original do arduino no mesmo código) e ele os converte para arquivos ".ino" que podem ser compilados para o arduino.    
 
 ##Para utilizar o Br.ino, siga os passos abaixo:    
-0. Infelizmente o nosso programa só funciona em computadores windows de base 64 bits, os nossos programadores estão trabalhando arduamente para finalizar versões compatíveis com os demais sistemas operacionais;
+0. Infelizmente o programa só funciona em computadores windows de base 64 bits, os nossos programadores estão trabalhando arduamente para finalizar versões compatíveis com os demais sistemas operacionais;
 1. Ligue o seu computador;   
 2. Baixe a versão mais recente na página de [releases](https://github.com/RatosDePC/Brino/releases).
 3. Depois de baixar, extraia os aquivos em algum lugar que você lembre (Dê nomes sugestivos para seus arquivos, utilizar  'dshnsjaikfh' pode dificultar para achá-los depois).
