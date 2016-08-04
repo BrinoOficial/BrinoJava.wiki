@@ -19,7 +19,7 @@ Mais informações sobre a configuração do Brino e utilização do compilador 
 
 ##Contato:
 É possível nos contactar pelo:
-* Nosso email @sup.br.ino@gmail.com ;
+* Nosso email sup.br.ino@gmail.com ;
 * Nossa página no face https://www.facebook.com/BrinoIDE/
 Qualquer duvida sobre o programa ou sobre o projeto é só mandar mensagem por inbox ou email que nós responderemos assim que possível!
 
