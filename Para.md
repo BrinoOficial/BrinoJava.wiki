@@ -12,3 +12,19 @@ para(inicializacao; condicao; incremento){
 
 A **inicialização** ocorre primeiro e apenas uma vez. A cada repetição a **condição** é testada; caso seja verdadeira, as instruções e o **incremento** são executados, então, a **condição** é testada novamente. Quando a condição se torna falsa, o loop acaba.     
 
+## Exemplo     
+```
+//Variar o brilho de um LED usando um pino PWM    
+Numero pinoPWM = 10; //LED em série com um resistor de 470 ohms no pino 10
+
+
+Configuracao(){    
+   // nao e necessaria configuracao     
+}
+
+Principal(){    
+   para(Numero i = 0; i <= 255; i++){    
+      Pino.escreverAnalogico(pinoPWM, i);    
+   }
+}
+```
