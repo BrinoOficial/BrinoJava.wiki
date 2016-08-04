@@ -2,6 +2,13 @@ O **para** é um laço de repetição delimitado por chaves. Um contador de incr
       
 A inicialização do **para** possui três partes:    
       
-```para(inicializacao; condicao; incremento){            
+```
+para(inicializacao; condicao; incremento){            
+
    //instrucoes;       
-}```
+
+}
+```
+
+A **inicialização** ocorre primeiro e apenas uma vez. A cada repetição a **condição** é testada; caso seja verdadeira, as instruções e o **incremento** são executados, então, a **condição** é testada novamente. Quando a condição se torna falsa, o loop acaba.     
+
