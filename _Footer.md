@@ -1,1 +1,1 @@
-O texto da documentação do Br.ino está licenciada sob uma licença [Creative Commons Attribution-ShareAlike 3.0 License](http://creativecommons.org/licenses/by-sa/3.0/). Códigos de exemplo são de domínio público.
+O texto da documentação do Br.ino está licenciada sob uma licença [Creative Commons Attribution-ShareAlike 3.0 License](http://creativecommons.org/licenses/by-sa/3.0/) e foi baseada na documentação do Arduino. Códigos de exemplo são de domínio público.
