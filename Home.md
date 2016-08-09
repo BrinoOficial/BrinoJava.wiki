@@ -2,7 +2,7 @@
 #Brino
 
 ***
-Brino é uma ferramenta de ensino de programação em português inovadora voltada para o início a programação, com o Arduino, para ser usada principalmente no nível básico pela sua linguagem simples e de fácil compreensão. Ela foi desenvolvida com o intuito de facilitar o processo de entendimento e produção de códigos para jovens programadores evitando longas teorias, pois relaciona-se ao Arduino desde o começo.
+Brino é uma ferramenta inovadora de ensino de programação em português voltada para quem está iniciando, já que foi feita para ser usada  principalmente no nível básico pela sua linguagem simples e de fácil compreensão. Ela foi desenvolvida com o intuito de facilitar o processo de entendimento e de produção de códigos por jovens programadores, evitando longas teorias , pois assemelha-se ao Arduino desde o começo.
 
 ##Como começar?
 Para aprender Brino, você vai precisar de:     
@@ -10,7 +10,7 @@ Para aprender Brino, você vai precisar de:
 * Uma placa Arduino;                
 * Um cabo para ligar o Arduino ao seu PC;     
 * Um reator nuclear (ou só uma tomada mesmo...);      
-* Algumas peças para montar os projetos;     
+* Algumas peças para montar os projetos (junpers, LEDs, protoboards, botões, etc);     
 * Disposição;        
 * Pizza (item importante).
 
@@ -18,9 +18,7 @@ Para aprender Brino, você vai precisar de:
 Mais informações sobre a configuração do Brino e utilização do compilador para edição do código podem ser encontradas na página de [Primeiros Passos](https://github.com/RatosDePC/Brino/wiki/Primeiros-Passos) no wiki do projeto ou na apostila sobre ele que esta disponível [aqui](https://github.com/StarFruitBrasil/ApostilaBrino). Nela você também encontrará projetos interessantes e um breve resumo sobre eletrônica e programação básicas.    
 
 ##Contato:
-É possível nos contactar pelo:
-* Nosso email sup.br.ino@gmail.com ;
-* Nossa página no face https://www.facebook.com/BrinoIDE/
+É possível nos contactar pelo nosso email sup.br.ino@gmail.com ou pela nossa página no face https://www.facebook.com/BrinoIDE/
 Qualquer duvida sobre o programa ou sobre o projeto é só mandar mensagem por inbox ou email que nós responderemos assim que possível!
 
 ##Como contribuir?
