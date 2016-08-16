@@ -1,4 +1,4 @@
-O **enquanto** irá repetir continuamente, e infinitamente, até que a expressão dentro dos parênteses () torna-se falsa. Algo deve mudar na variável testada ou o ‘enquanto’ nunca vai sair. Isto poderia ser em seu código como uma variável incrementada, ou uma condição externa, como o teste de um sensor.
+O **enquanto** irá repetir continuamente, e infinitamente, até que a expressão dentro dos parênteses () torne-se falsa. Algo deve mudar na variável testada ou o ‘enquanto’ nunca vai acabar. Isto poderia ser em seu código como uma variável incrementada, ou uma condição externa, como o teste de um sensor.
 
 ## Sintaxe
 ```
