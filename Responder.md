@@ -12,7 +12,7 @@ valor: qualquer tipo de variavel ou constante.
 Uma função para comparar uma entrada do sensor com um limiar.
 
 ```
- Numero checarSensor(){       
+Numero checarSensor(){       
     Se (LerAnalogico(0) > 400) {
         responder 1;
     Senao{
