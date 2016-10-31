@@ -10,7 +10,7 @@ Para aprender Brino, você vai precisar de:
 * Uma placa Arduino;                
 * Um cabo para ligar o Arduino ao seu PC;     
 * Um reator nuclear (ou só uma tomada mesmo...);      
-* Algumas peças para montar os projetos (junpers, LEDs, protoboards, botões, etc);     
+* Algumas peças para montar os projetos (jumpers, LEDs, protoboards, botões, etc);     
 * Disposição;        
 * Pizza (item importante).
 
